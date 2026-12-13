@@ -2,5 +2,5 @@
   "name": "CropGPT",
   "description": "Intelligent AI-powered agriculture platform for Indian farmers — crop disease detection, crop recommendation, soil health analysis, weather intelligence, mandi prices, and multilingual farming assistant.",
   "requestFramePermissions": ["microphone"],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  
 }
